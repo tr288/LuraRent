@@ -1,0 +1,8 @@
+llama-3.2-3b-instruct.Q4_K_M.gguf
+
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.DS_Stores
