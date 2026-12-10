@@ -54,3 +54,11 @@ lura-rent-data-intelligence/
 ├── README.md
 └── .gitignore
 ```
+Start the Streamlit application using:
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser, where you can upload and analyse rental agreements.
+
