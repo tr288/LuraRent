@@ -48,3 +48,20 @@ This is a collaborative project.
 ## Disclaimer
 
 Lura Rent is an informational agreement-analysis tool and does not replace professional legal advice.
+
+## Application Screenshots
+
+### Homepage
+![Lura Rent Homepage](screenshots/homepage.png)
+
+![Lura Rent Homepage](screenshots/homepage2.png)
+
+### Agreement Analysis
+![Agreement Analysis](screenshots/agreement_analysis_1.png)
+
+![Agreement Analysis](screenshots/agreement_analysis_2.png)
+
+### Audit Report
+![Audit Report](screenshots/bot1.png)
+![Audit Report](screenshots/bot2.png)
+![Audit Report](screenshots/bot3.png)
