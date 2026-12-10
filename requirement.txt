@@ -1,0 +1,56 @@
+## Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/tr288/LuraRent.git
+cd lura-rent-data-intelligence
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+Install the dependencies required by the relevant project component.
+
+For the data pipeline:
+
+```bash
+pip install -r dataset/requirements.txt
+```
+
+### 4. Configure Environment Variables
+
+Add the required API credentials through environment variables. Do not hardcode API keys or upload secret credentials.
+
+### 5. Run the Application
+
+Refer to the application entry point and its required dependencies before launching.
+
+## Project Structure
+
+```text
+lura-rent-data-intelligence/
+│
+├── app.py
+├── new_app.py
+├── dataset/
+│   ├── generatedataset.py
+│   ├── fixdataset.py
+│   ├── datasetfinal.json
+│   └── requirements.txt
+│
+├── screenshots/
+├── README.md
+└── .gitignore
+```

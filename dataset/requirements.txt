@@ -4,3 +4,4 @@
 pdfplumber>=0.11.0       # PDF text extraction
 google-genai>=1.0.0      # Gemini API (new SDK — do NOT use google-generativeai)
 tqdm>=4.66.0             # Progress bar
+
